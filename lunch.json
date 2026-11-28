@@ -1,6 +1,6 @@
 {
  "school": "Clarksville Elementary",
- "updated": "2026-11-28T13:43Z",
+ "updated": "2026-11-28T21:27Z",
  "days": [
   {
    "date": "2026-12-01",
@@ -38,57 +38,9 @@
    ]
   },
   {
-   "date": "2026-12-07",
-   "entrees": [
-    "Mcrib Sandwich",
-    "Assorted Anytimers"
-   ],
-   "sides": [
-    "Green Beans",
-    "Mashed potatoes",
-    "Cup & Fresh Fruit"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "entrees": [
-    "Taco's Beef or Chicken",
-    "Assorted Anytimers"
-   ],
-   "sides": [
-    "Carrot Bags",
-    "Bush's Best Taco Fiesta",
-    "Cup & Fresh Fruit"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "entrees": [
-    "Assorted Anytimers",
-    "Chicken Nuggets"
-   ],
-   "sides": [
-    "Straight Cut Fries",
-    "Celery Sticks w/Lf Dip",
-    "Cup & Fresh Fruit"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "entrees": [
-    "Spaghetti",
-    "Assorted Anytimers"
-   ],
-   "sides": [
-    "Steamed Broccoli",
-    "Cup & Fresh Fruit"
-   ]
-  },
-  {
-   "date": "2026-12-11",
+   "date": "2026-12-04",
    "entrees": [
     "Corn Dog",
-    "Assorted Anytimers",
     "Cereal Pack"
    ],
    "sides": [
@@ -98,54 +50,53 @@
    ]
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-07",
    "entrees": [
     "Chicken Nuggets",
     "Assorted Anytimers"
    ],
    "sides": [
-    "Baked Beans",
     "Mixed Vegetables",
+    "Baked Beans",
     "Cup & Fresh Fruit"
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-08",
    "entrees": [
     "Cheese Burger",
     "Assorted Anytimers"
    ],
    "sides": [
     "Carrot Bags",
+    "Oven Baked Fries",
     "Romaine Salad w/Tomato",
     "Cup & Fresh Fruit"
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-09",
    "entrees": [
     "Grilled Cheese w/Soup",
     "Assorted Anytimers"
    ],
    "sides": [
-    "Salad w/ tomato",
     "Cup & Fresh Fruit"
    ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-10",
    "entrees": [
-    "Salisbury Steak w/ roll",
+    "Meatballs with marinara",
     "Assorted Anytimers"
    ],
    "sides": [
-    "Mash Potatoes",
-    "Cooked Cabbage",
+    "Oven Baked Fries",
     "Cup & Fresh Fruit"
    ]
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-11",
    "entrees": [
     "Popcorn Chicken",
     "Assorted Anytimers"
@@ -153,6 +104,65 @@
    "sides": [
     "Green Beans",
     "Oven Baked Fries",
+    "Cup & Fresh Fruit"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "entrees": [
+    "Hamburger Helper",
+    "Assorted Anytimers"
+   ],
+   "sides": [
+    "Glazed Carrots",
+    "Cup & Fresh Fruit"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "entrees": [
+    "Chicken Sandwich w/ Bun",
+    "Assorted Anytimers"
+   ],
+   "sides": [
+    "Oven Baked Fries",
+    "Bush's Texas Ranchero",
+    "Cup & Fresh Fruit"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "entrees": [
+    "Oven Baked Chicken",
+    "Ham"
+   ],
+   "sides": [
+    "Green Beans",
+    "Mash Potatoes",
+    "Cup & Fresh Fruit"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "entrees": [
+    "Hot Dog",
+    "Assorted Anytimers"
+   ],
+   "sides": [
+    "Carrot Bags",
+    "Baked Beans",
+    "Cup & Fresh Fruit"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "entrees": [
+    "Assorted Pizza's",
+    "Assorted Anytimers"
+   ],
+   "sides": [
+    "Corn",
+    "Carrot Bags",
     "Cup & Fresh Fruit"
    ]
   }
